@@ -1,0 +1,5 @@
+# 只公開網頁需要的檔案：原始圖片和轉圖工具不上傳
+images/
+tools/
+__pycache__/
+_test.html
